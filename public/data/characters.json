@@ -1,0 +1,424 @@
+{
+  "characters": [
+    {
+      "id": "arthur_leywin",
+      "name": "Arthur Leywin",
+      "gender": "Male",
+      "elements": ["Fire", "Water", "Earth", "Wind", "Lightening", "Ice"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Leywin Family", "Other Adventurers", "Xyrus Academy Staff", "Disciplinary Committee", "Lances"],
+      "mana_core": "White",
+      "first_chapter": 1
+    },
+    {
+      "id": "tessia_eralith",
+      "name": "Tessia Eralith",
+      "gender": "Female",
+      "elements": ["Wind", "Plant"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Eralith Family", "Other Xyrus Academy Students", "Tessia's Team"],
+      "mana_core": "Silver",
+      "first_chapter": 16
+    },
+    {
+      "id": "lilia_helstea",
+      "name": "Lilia Helstea",
+      "gender": "Female",
+      "elements": ["Water"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Helstea Family", "Other Xyrus Academy Students"],
+      "mana_core": "Unknown",
+      "first_chapter": 37
+    },
+    {
+      "id": "helen_shard",
+      "name": "Helen Shard",
+      "gender": "Female",
+      "elements": ["Wind"],
+      "race": ["Human", "Elf"],
+      "affiliations": ["Dicathen", "Twin Horns Party"],
+      "mana_core": "Yellow",
+      "first_chapter": 6
+    },
+    {
+      "id": "virion_eralith",
+      "name": "Virion Eralith",
+      "gender": "Male",
+      "elements": ["Wind"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Eralith Family"],
+      "mana_core": "Silver",
+      "first_chapter": 20
+    },
+    {
+      "id": "lucas_wykes",
+      "name": "Lucas Wykes",
+      "gender": "Male",
+      "elements": ["Fire"],
+      "race": ["Human", "Elf"],
+      "affiliations": ["Dicathen", "Other Adventurers", "Other Xyrus Academy Students"],
+      "mana_core": "Yellow",
+      "first_chapter": 48
+    },
+    {
+      "id": "vanesy_glory",
+      "name": "Vanesy Glory",
+      "gender": "Female",
+      "elements": ["Fire", "Earth"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Xyrus Academy Staff"],
+      "mana_core": "Yellow",
+      "first_chapter": 97
+    },
+    {
+      "id": "gideon_bastius",
+      "name": "Gideon Bastius",
+      "gender": "Male",
+      "elements": ["None"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Xyrus Academy Staff"],
+      "mana_core": "None",
+      "first_chapter": 77
+    },
+    {
+      "id": "curtis_glayder",
+      "name": "Curtis Glayder",
+      "gender": "Male",
+      "elements": ["Fire"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Glayder Family", "Disciplinary Committee"],
+      "mana_core": "Silver",
+      "first_chapter": 48
+    },
+    {
+      "id": "kathyln_glayder",
+      "name": "Kathyln Glayder",
+      "gender": "Female",
+      "elements": ["Water", "Ice"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Glayder Family", "Disciplinary Committee"],
+      "mana_core": "Silver",
+      "first_chapter": 40
+    },
+    {
+      "id": "emily_watsken",
+      "name": "Emily Watsken",
+      "gender": "Female",
+      "elements": ["None"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Other Xyrus Academy Students", "Disciplinary Committee"],
+      "mana_core": "None",
+      "first_chapter": 95
+    },
+    {
+      "id": "jasmine_flamesworth",
+      "name": "Jasmine Flamesworth",
+      "gender": "Female",
+      "elements": ["Wind"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Twin Horns Party", "Flamesworth Family"],
+      "mana_core": "Yellow",
+      "first_chapter": 6
+    },
+    {
+      "id": "bairon_wykes",
+      "name": "Bairon Wykes",
+      "gender": "Male",
+      "elements": ["Lightning"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Lances"],
+      "mana_core": "White",
+      "first_chapter": 72
+    },
+    {
+      "id": "varay_aurae",
+      "name": "Varay Aurae",
+      "gender": "Female",
+      "elements": ["Ice"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Lances"],
+      "mana_core": "White",
+      "first_chapter": 82
+    },
+    {
+      "id": "mica_earthborn",
+      "name": "Mica Earthborn",
+      "gender": "Female",
+      "elements": ["Earth", "Gravity"],
+      "race": ["Dwarf"],
+      "affiliations": ["Dicathen", "Lances", "Earthborn Family"],
+      "mana_core": "White",
+      "first_chapter": 101
+    },
+    {
+      "id": "olfred_warend",
+      "name": "Olfred Warend",
+      "gender": "Male",
+      "elements": ["Earth", "Fire", "Magma"],
+      "race": ["Dwarf"],
+      "affiliations": ["Dicathen", "Lances"],
+      "mana_core": "White",
+      "first_chapter": 101
+    },
+    {
+      "id": "camus_selaridon",
+      "name": "Camus Selaridon",
+      "gender": "Male",
+      "elements": ["Wind"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Other Elves"],
+      "mana_core": "White",
+      "first_chapter": 208
+    },
+    {
+      "id": "seris_vritra",
+      "name": "Seris Vritra",
+      "gender": "Female",
+      "elements": ["Wind"],
+      "race": ["Human", "Asura"],
+      "affiliations": ["Alacrya", "Scythes"],
+      "mana_core": "White",
+      "first_chapter": 194
+    },
+    {
+      "id": "uto",
+      "name": "Uto",
+      "gender": "Male",
+      "elements": ["Iron"],
+      "race": ["Human", "Asura"],
+      "affiliations": ["Alacrya", "Retainers"],
+      "mana_core": "White",
+      "first_chapter": 119
+    },
+    {
+      "id": "cylrit",
+      "name": "Cylrit",
+      "gender": "Male",
+      "elements": ["Fog"],
+      "race": ["Human", "Asura"],
+      "affiliations": ["Alacrya", "Retainers"],
+      "mana_core": "White",
+      "first_chapter": 177
+    },
+    {
+      "id": "jagrette",
+      "name": "Jagrette",
+      "gender": "Female",
+      "elements": ["Acid", "Plant"],
+      "race": ["Human", "Asura"],
+      "affiliations": ["Alacrya", "Retainers"],
+      "mana_core": "White",
+      "first_chapter": 191
+    },
+    {
+      "id": "kezess_indrath",
+      "name": "Kezess Indrath",
+      "gender": "Male",
+      "elements": ["Unknown"],
+      "race": ["Asura"],
+      "affiliations": ["Asura", "Indrath Clan"],
+      "mana_core": "White",
+      "first_chapter": 151
+    },
+    {
+      "id": "reynolds_leywin",
+      "name": "Reynolds Leywin",
+      "gender": "Male",
+      "elements": ["Fire"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Leywin Family", "Twin Horns Party"],
+      "mana_core": "Orange",
+      "first_chapter": 1
+    },
+    {
+      "id": "alice_leywin",
+      "name": "Alice Leywin",
+      "gender": "Female",
+      "elements": ["Emitter"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Leywin Family", "Twin Horns Party"],
+      "mana_core": "Unknown",
+      "first_chapter": 1
+    },
+    {
+      "id": "eleanor_leywin",
+      "name": "Eleanor Leywin",
+      "gender": "Female",
+      "elements": ["None"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Leywin Family"],
+      "mana_core": "Dark Red",
+      "first_chapter": 29
+    },
+    {
+      "id": "angela_leywin",
+      "name": "Angela Rose",
+      "gender": "Female",
+      "elements": ["Wind"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Twin Horns Party"],
+      "mana_core": "Orange",
+      "first_chapter": 6
+    },
+    {
+      "id": "durden_walker",
+      "name": "Durden Walker",
+      "gender": "Male",
+      "elements": ["Earth"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Twin Horns Party"],
+      "mana_core": "Orange",
+      "first_chapter": 6
+    },
+    {
+      "id": "adam_krensh",
+      "name": "Adam Krensh",
+      "gender": "Male",
+      "elements": ["None"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Twin Horns Party"],
+      "mana_core": "Orange",
+      "first_chapter": 6
+    },
+    {
+      "id": "dawsid_greysunders",
+      "name": "Dawsid Greysunders",
+      "gender": "Male",
+      "elements": ["None"],
+      "race": ["Dwarf"],
+      "affiliations": ["Dicathen", "Greysunders Family"],
+      "mana_core": "Orange",
+      "first_chapter": 82
+    },
+    {
+      "id": "kaspian_bladeheart",
+      "name": "Kaspian Bladeheart",
+      "gender": "Male",
+      "elements": ["Wind"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Xyrus Adventurer's Guild"],
+      "mana_core": "Yellow",
+      "first_chapter": 48
+    },
+    {
+      "id": "elijah_knight",
+      "name": "Elijah Knight",
+      "gender": "Male",
+      "elements": ["Earth", "Iron"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Other Adventurers", "Other Xyrus Academy Students"],
+      "mana_core": "Orange",
+      "first_chapter": 49
+    },
+    {
+      "id": "claire_bladeheart",
+      "name": "Claire Bladeheart",
+      "gender": "Female",
+      "elements": ["Fire", "Wind"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Disciplinary Committee"],
+      "mana_core": "Orange",
+      "first_chapter": 91
+    },
+    {
+      "id": "feyrith_ivsaar_iii",
+      "name": "Feyrith Ivsaar III",
+      "gender": "Male",
+      "elements": ["Water"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Disciplinary Committee"],
+      "mana_core": "Orange",
+      "first_chapter": 29
+    },
+    {
+      "id": "theodore_maxwell",
+      "name": "Theodore Maxwell",
+      "gender": "Male",
+      "elements": ["Earth", "Gravity"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Disciplinary Committee"],
+      "mana_core": "Orange",
+      "first_chapter": 91
+    },
+    {
+      "id": "doradrea_oreguard",
+      "name": "Doradrea Oreguard",
+      "gender": "Female",
+      "elements": ["Earth"],
+      "race": ["Dwarf"],
+      "affiliations": ["Dicathen", "Disciplinary Committee"],
+      "mana_core": "Orange",
+      "first_chapter": 91
+    },
+    {
+      "id": "kai_crestless",
+      "name": "Kai Crestless",
+      "gender": "Male",
+      "elements": ["Unknown"],
+      "race": ["Human"],
+      "affiliations": ["Alacrya", "Disciplinary Committee"],
+      "mana_core": "Unknown",
+      "first_chapter": 91
+    },
+    {
+      "id": "alea_triscan",
+      "name": "Alea Triscan",
+      "gender": "Female",
+      "elements": ["Plant"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Lances"],
+      "mana_core": "White",
+      "first_chapter": 82
+    },
+    {
+      "id": "aya_grephin",
+      "name": "Aya Grephin",
+      "gender": "Female",
+      "elements": ["Wind", "Sound"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Lances"],
+      "mana_core": "White",
+      "first_chapter": 101
+    },
+    {
+      "id": "albold_chaffer",
+      "name": "Albold Chaffer",
+      "gender": "Male",
+      "elements": ["Unknown"],
+      "race": ["Elf"],
+      "affiliations": ["Dicathen", "Other Elves"],
+      "mana_core": "Silver",
+      "first_chapter": 220
+    },
+    {
+      "id": "stannard_berwick",
+      "name": "Stannard Berwick",
+      "gender": "Male",
+      "elements": ["Wind", "Fire"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Tessia's Team"],
+      "mana_core": "Yellow",
+      "first_chapter": 168
+    },
+    {
+      "id": "darvus_clarell",
+      "name": "Darvus Clarell",
+      "gender": "Male",
+      "elements": ["Earth"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Tessia's Team"],
+      "mana_core": "Yellow",
+      "first_chapter": 168
+    },
+    {
+      "id": "caria_rede",
+      "name": "Caria Rede",
+      "gender": "Female",
+      "elements": ["Earth"],
+      "race": ["Human"],
+      "affiliations": ["Dicathen", "Tessia's Team"],
+      "mana_core": "Yellow",
+      "first_chapter": 168
+    }
+  ]
+}
